@@ -1,0 +1,247 @@
+(N) 2026-01-11T11:48:07 - qBittorrent v5.1.4 started. Process ID: 149
+(N) 2026-01-11T11:48:07 - Using config directory: /config/qBittorrent
+(N) 2026-01-11T11:48:07 - Trying to listen on the following list of IP addresses: "0.0.0.0:6881,[::]:6881"
+(I) 2026-01-11T11:48:07 - Peer ID: "-qB5140-"
+(I) 2026-01-11T11:48:07 - HTTP User-Agent: "qBittorrent/5.1.4"
+(I) 2026-01-11T11:48:07 - Distributed Hash Table (DHT) support: ON
+(I) 2026-01-11T11:48:07 - Local Peer Discovery support: ON
+(I) 2026-01-11T11:48:07 - Peer Exchange (PeX) support: ON
+(I) 2026-01-11T11:48:07 - Anonymous mode: OFF
+(I) 2026-01-11T11:48:07 - Encryption support: ON
+(I) 2026-01-11T11:48:07 - Successfully listening on IP. IP: "127.0.0.1". Port: "TCP/6881"
+(I) 2026-01-11T11:48:07 - Successfully listening on IP. IP: "127.0.0.1". Port: "UTP/6881"
+(I) 2026-01-11T11:48:07 - Successfully listening on IP. IP: "172.19.0.4". Port: "TCP/6881"
+(I) 2026-01-11T11:48:07 - Successfully listening on IP. IP: "172.19.0.4". Port: "UTP/6881"
+(I) 2026-01-11T11:48:07 - Successfully listening on IP. IP: "::1". Port: "TCP/6881"
+(I) 2026-01-11T11:48:07 - Successfully listening on IP. IP: "::1". Port: "UTP/6881"
+(W) 2026-01-11T11:48:07 - Couldn't load IP geolocation database. Reason: No such file or directory
+(N) 2026-01-11T11:48:07 - Using built-in WebUI.
+(W) 2026-01-11T11:48:07 - Couldn't load WebUI translation for selected locale (C).
+(N) 2026-01-11T11:48:07 - WebUI: Now listening on IP: *, port: 8080
+(I) 2026-01-11T11:48:08 - Detected external IP. IP: "117.193.21.34"
+(I) 2026-01-11T11:48:08 - IP geolocation database loaded. Type: DBIP-Country-Lite. Build time: Thu Jan 1 02:26:44 2026.
+(I) 2026-01-11T11:48:08 - Successfully updated IP geolocation database.
+(W) 2026-01-11T11:54:17 - WebAPI login failure. Reason: invalid credentials, attempt count: 1, IP: ::ffff:172.19.0.3, username: admin
+(W) 2026-01-11T11:57:54 - WebAPI login failure. Reason: invalid credentials, attempt count: 1, IP: ::ffff:172.19.0.1, username: admin
+(W) 2026-01-11T11:58:00 - WebAPI login failure. Reason: invalid credentials, attempt count: 2, IP: ::ffff:172.19.0.1, username: admin
+(N) 2026-01-11T11:58:58 - WebAPI login success. IP: ::ffff:172.19.0.1
+(N) 2026-01-11T12:00:16 - WebAPI login success. IP: ::ffff:172.19.0.3
+(N) 2026-01-11T12:14:30 - qBittorrent termination initiated
+(N) 2026-01-11T12:14:30 - Saving resume data completed.
+(N) 2026-01-11T12:14:30 - BitTorrent session successfully finished.
+(N) 2026-01-11T12:14:30 - qBittorrent is now ready to exit
+(N) 2026-01-11T12:15:48 - qBittorrent v5.1.4 started. Process ID: 146
+(N) 2026-01-11T12:15:48 - Using config directory: /config/qBittorrent
+(N) 2026-01-11T12:15:48 - Trying to listen on the following list of IP addresses: "0.0.0.0:6881,[::]:6881"
+(I) 2026-01-11T12:15:48 - Peer ID: "-qB5140-"
+(I) 2026-01-11T12:15:48 - HTTP User-Agent: "qBittorrent/5.1.4"
+(I) 2026-01-11T12:15:48 - Distributed Hash Table (DHT) support: ON
+(I) 2026-01-11T12:15:48 - Local Peer Discovery support: ON
+(I) 2026-01-11T12:15:48 - Peer Exchange (PeX) support: ON
+(I) 2026-01-11T12:15:48 - Anonymous mode: OFF
+(I) 2026-01-11T12:15:48 - Encryption support: ON
+(I) 2026-01-11T12:15:48 - Successfully listening on IP. IP: "127.0.0.1". Port: "TCP/6881"
+(I) 2026-01-11T12:15:48 - Successfully listening on IP. IP: "127.0.0.1". Port: "UTP/6881"
+(I) 2026-01-11T12:15:48 - Successfully listening on IP. IP: "172.19.0.4". Port: "TCP/6881"
+(I) 2026-01-11T12:15:48 - Successfully listening on IP. IP: "172.19.0.4". Port: "UTP/6881"
+(I) 2026-01-11T12:15:48 - Successfully listening on IP. IP: "::1". Port: "TCP/6881"
+(I) 2026-01-11T12:15:48 - Successfully listening on IP. IP: "::1". Port: "UTP/6881"
+(I) 2026-01-11T12:15:48 - IP geolocation database loaded. Type: DBIP-Country-Lite. Build time: Thu Jan 1 02:26:44 2026.
+(N) 2026-01-11T12:15:49 - Using built-in WebUI.
+(W) 2026-01-11T12:15:49 - Couldn't load WebUI translation for selected locale (C).
+(N) 2026-01-11T12:15:49 - WebUI: Now listening on IP: *, port: 8080
+(I) 2026-01-11T12:15:49 - Detected external IP. IP: "117.193.21.34"
+(W) 2026-01-11T12:15:51 - WebAPI login failure. Reason: invalid credentials, attempt count: 1, IP: ::ffff:172.19.0.2, username: admin
+(W) 2026-01-11T12:15:51 - WebAPI login failure. Reason: invalid credentials, attempt count: 2, IP: ::ffff:172.19.0.2, username: admin
+(W) 2026-01-11T12:15:51 - WebAPI login failure. Reason: invalid credentials, attempt count: 3, IP: ::ffff:172.19.0.2, username: admin
+(W) 2026-01-11T12:15:51 - WebAPI login failure. Reason: invalid credentials, attempt count: 4, IP: ::ffff:172.19.0.2, username: admin
+(W) 2026-01-11T12:15:51 - WebAPI login failure. Reason: invalid credentials, attempt count: 5, IP: ::ffff:172.19.0.2, username: admin
+(W) 2026-01-11T12:15:51 - WebAPI login failure. Reason: IP has been banned, IP: ::ffff:172.19.0.2, username: admin
+(W) 2026-01-11T12:16:20 - WebAPI login failure. Reason: IP has been banned, IP: ::ffff:172.19.0.2, username: admin
+(W) 2026-01-11T12:16:25 - WebAPI login failure. Reason: IP has been banned, IP: ::ffff:172.19.0.2, username: admin
+(W) 2026-01-11T12:17:50 - WebAPI login failure. Reason: IP has been banned, IP: ::ffff:172.19.0.2, username: admin
+(W) 2026-01-11T12:17:55 - WebAPI login failure. Reason: IP has been banned, IP: ::ffff:172.19.0.2, username: admin
+(W) 2026-01-11T12:18:23 - WebAPI login failure. Reason: IP has been banned, IP: ::ffff:172.19.0.2, username: admin
+(W) 2026-01-11T12:18:23 - WebAPI login failure. Reason: IP has been banned, IP: ::ffff:172.19.0.2, username: admin
+(W) 2026-01-11T12:18:23 - WebAPI login failure. Reason: IP has been banned, IP: ::ffff:172.19.0.2, username: admin
+(W) 2026-01-11T12:19:20 - WebAPI login failure. Reason: IP has been banned, IP: ::ffff:172.19.0.2, username: admin
+(W) 2026-01-11T12:19:25 - WebAPI login failure. Reason: IP has been banned, IP: ::ffff:172.19.0.2, username: admin
+(W) 2026-01-11T12:20:35 - WebAPI login failure. Reason: IP has been banned, IP: ::ffff:172.19.0.2, username: admin
+(W) 2026-01-11T12:20:50 - WebAPI login failure. Reason: IP has been banned, IP: ::ffff:172.19.0.2, username: admin
+(W) 2026-01-11T12:20:55 - WebAPI login failure. Reason: IP has been banned, IP: ::ffff:172.19.0.2, username: admin
+(W) 2026-01-11T12:22:02 - WebAPI login failure. Reason: IP has been banned, IP: ::ffff:172.19.0.2, username: admin
+(W) 2026-01-11T12:22:07 - WebAPI login failure. Reason: IP has been banned, IP: ::ffff:172.19.0.2, username: admin
+(W) 2026-01-11T12:23:20 - WebAPI login failure. Reason: IP has been banned, IP: ::ffff:172.19.0.2, username: admin
+(W) 2026-01-11T12:23:25 - WebAPI login failure. Reason: IP has been banned, IP: ::ffff:172.19.0.2, username: admin
+(W) 2026-01-11T12:23:40 - WebAPI login failure. Reason: IP has been banned, IP: ::ffff:172.19.0.2, username: admin
+(W) 2026-01-11T12:24:50 - WebAPI login failure. Reason: IP has been banned, IP: ::ffff:172.19.0.2, username: admin
+(W) 2026-01-11T12:24:55 - WebAPI login failure. Reason: IP has been banned, IP: ::ffff:172.19.0.2, username: admin
+(W) 2026-01-11T12:26:00 - WebAPI login failure. Reason: IP has been banned, IP: ::ffff:172.19.0.2, username: admin
+(N) 2026-01-11T12:26:01 - WebAPI login success. IP: ::ffff:172.19.0.1
+(W) 2026-01-11T12:26:20 - WebAPI login failure. Reason: IP has been banned, IP: ::ffff:172.19.0.2, username: admin
+(W) 2026-01-11T12:26:25 - WebAPI login failure. Reason: IP has been banned, IP: ::ffff:172.19.0.2, username: admin
+(N) 2026-01-11T12:27:17 - WebUI translation for selected locale (en) has been successfully loaded.
+(N) 2026-01-11T12:27:49 - Added new torrent. Torrent: "One Piece.S04.1080p.NF.WEB-DL.DDP2.0.x264-KQRM"
+(W) 2026-01-11T12:28:00 - File error alert. Torrent: "One Piece.S04.1080p.NF.WEB-DL.DDP2.0.x264-KQRM". File: "/downloads/One Piece.S04.1080p.NF.WEB-DL.DDP2.0.x264-KQRM/One.Piece.S004E093.Off.to.the.Desert.Kingdom!.The.Rain-Summoning.Powder.and.the.Rebel.Army!.1080p.NF.WEB-DL.DDP2.0.x264-KQRM.mkv". Reason: "One Piece.S04.1080p.NF.WEB-DL.DDP2.0.x264-KQRM file_open (/downloads/One Piece.S04.1080p.NF.WEB-DL.DDP2.0.x264-KQRM/One.Piece.S004E093.Off.to.the.Desert.Kingdom!.The.Rain-Summoning.Powder.and.the.Rebel.Army!.1080p.NF.WEB-DL.DDP2.0.x264-KQRM.mkv) error: Permission denied"
+(N) 2026-01-11T12:29:04 - Added new torrent. Torrent: "One Piece.S05.1080p.NF.WEB-DL.DDP2.0.x264-KQRM"
+(W) 2026-01-11T12:29:17 - File error alert. Torrent: "One Piece.S05.1080p.NF.WEB-DL.DDP2.0.x264-KQRM". File: "/downloads/One Piece.S05.1080p.NF.WEB-DL.DDP2.0.x264-KQRM/One.Piece.S005E131.The.First.Patient!.The.Untold.Story.Of.The.Rumble.Ball!.1080p.NF.WEB-DL.DDP2.0.x264-KQRM.mkv". Reason: "One Piece.S05.1080p.NF.WEB-DL.DDP2.0.x264-KQRM file_open (/downloads/One Piece.S05.1080p.NF.WEB-DL.DDP2.0.x264-KQRM/One.Piece.S005E131.The.First.Patient!.The.Untold.Story.Of.The.Rumble.Ball!.1080p.NF.WEB-DL.DDP2.0.x264-KQRM.mkv) error: Permission denied"
+(N) 2026-01-11T12:32:04 - Added new torrent. Torrent: "One.Piece.S06.1080p.NF.WEB-DL.DDP2.0.x264-KQRM"
+(W) 2026-01-11T12:32:12 - File error alert. Torrent: "One.Piece.S06.1080p.NF.WEB-DL.DDP2.0.x264-KQRM". File: "/downloads/One.Piece.S06.1080p.NF.WEB-DL.DDP2.0.x264-KQRM/One.Piece.S06E172.Ordeal.of.Swamp!.Pirate.Chopper.vs.Gedatsu!!.1080p.NF.WEB-DL.DDP2.0.x264-KQRM.mkv". Reason: "One.Piece.S06.1080p.NF.WEB-DL.DDP2.0.x264-KQRM file_open (/downloads/One.Piece.S06.1080p.NF.WEB-DL.DDP2.0.x264-KQRM/One.Piece.S06E172.Ordeal.of.Swamp!.Pirate.Chopper.vs.Gedatsu!!.1080p.NF.WEB-DL.DDP2.0.x264-KQRM.mkv) error: Permission denied"
+(N) 2026-01-11T12:33:56 - Added new torrent. Torrent: "[SubsPlease] One Piece - 1143v2 (720p) [C99EFFF5].mkv"
+(N) 2026-01-11T12:35:38 - Torrent removed. Torrent: "One Piece.S04.1080p.NF.WEB-DL.DDP2.0.x264-KQRM"
+(N) 2026-01-11T12:35:38 - Torrent content removed. Torrent: "One Piece.S04.1080p.NF.WEB-DL.DDP2.0.x264-KQRM"
+(W) 2026-01-11T12:35:42 - File error alert. Torrent: "[SubsPlease] One Piece - 1143v2 (720p) [C99EFFF5].mkv". File: "/downloads/[SubsPlease] One Piece - 1143v2 (720p) [C99EFFF5].mkv". Reason: "[SubsPlease] One Piece - 1143v2 (720p) [C99EFFF5].mkv file_open (/downloads/[SubsPlease] One Piece - 1143v2 (720p) [C99EFFF5].mkv) error: Permission denied"
+(N) 2026-01-11T12:35:49 - Torrent removed. Torrent: "One Piece.S05.1080p.NF.WEB-DL.DDP2.0.x264-KQRM"
+(N) 2026-01-11T12:36:02 - Torrent removed. Torrent: "One.Piece.S06.1080p.NF.WEB-DL.DDP2.0.x264-KQRM"
+(N) 2026-01-11T12:36:25 - Torrent removed. Torrent: "[SubsPlease] One Piece - 1143v2 (720p) [C99EFFF5].mkv"
+(N) 2026-01-11T12:36:25 - Torrent content removed. Torrent: "[SubsPlease] One Piece - 1143v2 (720p) [C99EFFF5].mkv"
+(N) 2026-01-11T12:40:03 - qBittorrent termination initiated
+(N) 2026-01-11T12:40:03 - Saving resume data completed.
+(N) 2026-01-11T12:40:03 - BitTorrent session successfully finished.
+(N) 2026-01-11T12:40:03 - qBittorrent is now ready to exit
+(N) 2026-01-11T12:40:12 - qBittorrent v5.1.4 started. Process ID: 147
+(N) 2026-01-11T12:40:12 - Using config directory: /config/qBittorrent
+(N) 2026-01-11T12:40:12 - Trying to listen on the following list of IP addresses: "0.0.0.0:6881,[::]:6881"
+(I) 2026-01-11T12:40:12 - Peer ID: "-qB5140-"
+(I) 2026-01-11T12:40:12 - HTTP User-Agent: "qBittorrent/5.1.4"
+(I) 2026-01-11T12:40:12 - Distributed Hash Table (DHT) support: ON
+(I) 2026-01-11T12:40:12 - Local Peer Discovery support: ON
+(I) 2026-01-11T12:40:12 - Peer Exchange (PeX) support: ON
+(I) 2026-01-11T12:40:12 - Anonymous mode: OFF
+(I) 2026-01-11T12:40:12 - Encryption support: ON
+(I) 2026-01-11T12:40:12 - Successfully listening on IP. IP: "127.0.0.1". Port: "TCP/6881"
+(I) 2026-01-11T12:40:12 - Successfully listening on IP. IP: "127.0.0.1". Port: "UTP/6881"
+(I) 2026-01-11T12:40:12 - Successfully listening on IP. IP: "172.19.0.2". Port: "TCP/6881"
+(I) 2026-01-11T12:40:12 - Successfully listening on IP. IP: "172.19.0.2". Port: "UTP/6881"
+(I) 2026-01-11T12:40:12 - Successfully listening on IP. IP: "::1". Port: "TCP/6881"
+(I) 2026-01-11T12:40:12 - Successfully listening on IP. IP: "::1". Port: "UTP/6881"
+(I) 2026-01-11T12:40:12 - IP geolocation database loaded. Type: DBIP-Country-Lite. Build time: Thu Jan 1 02:26:44 2026.
+(N) 2026-01-11T12:40:12 - Using built-in WebUI.
+(N) 2026-01-11T12:40:12 - WebUI translation for selected locale (en) has been successfully loaded.
+(N) 2026-01-11T12:40:12 - WebUI: Now listening on IP: *, port: 8080
+(I) 2026-01-11T12:40:13 - Detected external IP. IP: "117.193.21.34"
+(N) 2026-01-11T12:58:20 - qBittorrent termination initiated
+(N) 2026-01-11T12:58:20 - Saving resume data completed.
+(N) 2026-01-11T12:58:20 - BitTorrent session successfully finished.
+(N) 2026-01-11T12:58:20 - qBittorrent is now ready to exit
+(N) 2026-01-11T12:58:44 - qBittorrent v5.1.4 started. Process ID: 146
+(N) 2026-01-11T12:58:44 - Using config directory: /config/qBittorrent
+(N) 2026-01-11T12:58:44 - Trying to listen on the following list of IP addresses: "0.0.0.0:6881,[::]:6881"
+(I) 2026-01-11T12:58:44 - Peer ID: "-qB5140-"
+(I) 2026-01-11T12:58:44 - HTTP User-Agent: "qBittorrent/5.1.4"
+(I) 2026-01-11T12:58:44 - Distributed Hash Table (DHT) support: ON
+(I) 2026-01-11T12:58:44 - Local Peer Discovery support: ON
+(I) 2026-01-11T12:58:44 - Peer Exchange (PeX) support: ON
+(I) 2026-01-11T12:58:44 - Anonymous mode: OFF
+(I) 2026-01-11T12:58:44 - Encryption support: ON
+(I) 2026-01-11T12:58:44 - Successfully listening on IP. IP: "127.0.0.1". Port: "TCP/6881"
+(I) 2026-01-11T12:58:44 - Successfully listening on IP. IP: "127.0.0.1". Port: "UTP/6881"
+(I) 2026-01-11T12:58:44 - Successfully listening on IP. IP: "172.19.0.3". Port: "TCP/6881"
+(I) 2026-01-11T12:58:44 - Successfully listening on IP. IP: "172.19.0.3". Port: "UTP/6881"
+(I) 2026-01-11T12:58:44 - Successfully listening on IP. IP: "::1". Port: "TCP/6881"
+(I) 2026-01-11T12:58:44 - Successfully listening on IP. IP: "::1". Port: "UTP/6881"
+(I) 2026-01-11T12:58:44 - IP geolocation database loaded. Type: DBIP-Country-Lite. Build time: Thu Jan 1 02:26:44 2026.
+(N) 2026-01-11T12:58:44 - Using built-in WebUI.
+(N) 2026-01-11T12:58:44 - WebUI translation for selected locale (en) has been successfully loaded.
+(N) 2026-01-11T12:58:44 - WebUI: Now listening on IP: *, port: 8080
+(I) 2026-01-11T12:58:45 - Detected external IP. IP: "117.193.21.34"
+(N) 2026-01-11T13:29:08 - qBittorrent termination initiated
+(N) 2026-01-11T13:29:08 - Saving resume data completed.
+(N) 2026-01-11T13:29:08 - BitTorrent session successfully finished.
+(N) 2026-01-11T13:29:08 - qBittorrent is now ready to exit
+(N) 2026-01-11T13:29:19 - qBittorrent v5.1.4 started. Process ID: 147
+(N) 2026-01-11T13:29:19 - Using config directory: /config/qBittorrent
+(N) 2026-01-11T13:29:19 - Trying to listen on the following list of IP addresses: "0.0.0.0:6881,[::]:6881"
+(I) 2026-01-11T13:29:19 - Peer ID: "-qB5140-"
+(I) 2026-01-11T13:29:19 - HTTP User-Agent: "qBittorrent/5.1.4"
+(I) 2026-01-11T13:29:19 - Distributed Hash Table (DHT) support: ON
+(I) 2026-01-11T13:29:19 - Local Peer Discovery support: ON
+(I) 2026-01-11T13:29:19 - Peer Exchange (PeX) support: ON
+(I) 2026-01-11T13:29:19 - Anonymous mode: OFF
+(I) 2026-01-11T13:29:19 - Encryption support: ON
+(I) 2026-01-11T13:29:19 - Successfully listening on IP. IP: "127.0.0.1". Port: "TCP/6881"
+(I) 2026-01-11T13:29:19 - Successfully listening on IP. IP: "127.0.0.1". Port: "UTP/6881"
+(I) 2026-01-11T13:29:19 - Successfully listening on IP. IP: "172.19.0.2". Port: "TCP/6881"
+(I) 2026-01-11T13:29:19 - Successfully listening on IP. IP: "172.19.0.2". Port: "UTP/6881"
+(I) 2026-01-11T13:29:19 - Successfully listening on IP. IP: "::1". Port: "TCP/6881"
+(I) 2026-01-11T13:29:19 - Successfully listening on IP. IP: "::1". Port: "UTP/6881"
+(I) 2026-01-11T13:29:19 - IP geolocation database loaded. Type: DBIP-Country-Lite. Build time: Thu Jan 1 02:26:44 2026.
+(N) 2026-01-11T13:29:19 - Using built-in WebUI.
+(N) 2026-01-11T13:29:19 - WebUI translation for selected locale (en) has been successfully loaded.
+(N) 2026-01-11T13:29:19 - WebUI: Now listening on IP: *, port: 8080
+(I) 2026-01-11T13:29:19 - Detected external IP. IP: "117.193.21.34"
+(N) 2026-01-11T13:29:56 - qBittorrent termination initiated
+(N) 2026-01-11T13:29:56 - Saving resume data completed.
+(N) 2026-01-11T13:29:56 - BitTorrent session successfully finished.
+(N) 2026-01-11T13:29:56 - qBittorrent is now ready to exit
+(N) 2026-01-11T13:30:45 - qBittorrent v5.1.4 started. Process ID: 146
+(N) 2026-01-11T13:30:45 - Using config directory: /config/qBittorrent
+(N) 2026-01-11T13:30:45 - Trying to listen on the following list of IP addresses: "0.0.0.0:6881,[::]:6881"
+(I) 2026-01-11T13:30:45 - Peer ID: "-qB5140-"
+(I) 2026-01-11T13:30:45 - HTTP User-Agent: "qBittorrent/5.1.4"
+(I) 2026-01-11T13:30:45 - Distributed Hash Table (DHT) support: ON
+(I) 2026-01-11T13:30:45 - Local Peer Discovery support: ON
+(I) 2026-01-11T13:30:45 - Peer Exchange (PeX) support: ON
+(I) 2026-01-11T13:30:45 - Anonymous mode: OFF
+(I) 2026-01-11T13:30:45 - Encryption support: ON
+(I) 2026-01-11T13:30:45 - Successfully listening on IP. IP: "127.0.0.1". Port: "TCP/6881"
+(I) 2026-01-11T13:30:45 - Successfully listening on IP. IP: "127.0.0.1". Port: "UTP/6881"
+(I) 2026-01-11T13:30:45 - Successfully listening on IP. IP: "172.19.0.4". Port: "TCP/6881"
+(I) 2026-01-11T13:30:45 - Successfully listening on IP. IP: "172.19.0.4". Port: "UTP/6881"
+(I) 2026-01-11T13:30:45 - IP geolocation database loaded. Type: DBIP-Country-Lite. Build time: Thu Jan 1 02:26:44 2026.
+(N) 2026-01-11T13:30:45 - Using built-in WebUI.
+(N) 2026-01-11T13:30:45 - WebUI translation for selected locale (en) has been successfully loaded.
+(N) 2026-01-11T13:30:45 - WebUI: Now listening on IP: *, port: 8080
+(I) 2026-01-11T13:30:45 - Successfully listening on IP. IP: "::1". Port: "TCP/6881"
+(I) 2026-01-11T13:30:45 - Successfully listening on IP. IP: "::1". Port: "UTP/6881"
+(I) 2026-01-11T13:30:45 - Detected external IP. IP: "117.193.21.34"
+(N) 2026-01-11T16:36:45 - qBittorrent termination initiated
+(N) 2026-01-11T16:36:45 - Saving resume data completed.
+(N) 2026-01-11T16:36:45 - BitTorrent session successfully finished.
+(N) 2026-01-11T16:36:45 - qBittorrent is now ready to exit
+(N) 2026-01-29T05:29:38 - qBittorrent v5.1.4 started. Process ID: 147
+(N) 2026-01-29T05:29:38 - Using config directory: /config/qBittorrent
+(N) 2026-01-29T05:29:38 - Trying to listen on the following list of IP addresses: "0.0.0.0:6881,[::]:6881"
+(I) 2026-01-29T05:29:38 - Peer ID: "-qB5140-"
+(I) 2026-01-29T05:29:38 - HTTP User-Agent: "qBittorrent/5.1.4"
+(I) 2026-01-29T05:29:38 - Distributed Hash Table (DHT) support: ON
+(I) 2026-01-29T05:29:38 - Local Peer Discovery support: ON
+(I) 2026-01-29T05:29:38 - Peer Exchange (PeX) support: ON
+(I) 2026-01-29T05:29:38 - Anonymous mode: OFF
+(I) 2026-01-29T05:29:38 - Encryption support: ON
+(I) 2026-01-29T05:29:38 - Successfully listening on IP. IP: "127.0.0.1". Port: "TCP/6881"
+(I) 2026-01-29T05:29:38 - Successfully listening on IP. IP: "127.0.0.1". Port: "UTP/6881"
+(I) 2026-01-29T05:29:38 - Successfully listening on IP. IP: "172.19.0.3". Port: "TCP/6881"
+(I) 2026-01-29T05:29:38 - Successfully listening on IP. IP: "172.19.0.3". Port: "UTP/6881"
+(I) 2026-01-29T05:29:38 - Successfully listening on IP. IP: "::1". Port: "TCP/6881"
+(I) 2026-01-29T05:29:38 - Successfully listening on IP. IP: "::1". Port: "UTP/6881"
+(I) 2026-01-29T05:29:38 - IP geolocation database loaded. Type: DBIP-Country-Lite. Build time: Thu Jan 1 02:26:44 2026.
+(N) 2026-01-29T05:29:38 - Using built-in WebUI.
+(N) 2026-01-29T05:29:38 - WebUI translation for selected locale (en) has been successfully loaded.
+(N) 2026-01-29T05:29:38 - WebUI: Now listening on IP: *, port: 8080
+(I) 2026-01-29T05:29:38 - Detected external IP. IP: "117.202.67.99"
+(N) 2026-01-29T08:36:19 - qBittorrent termination initiated
+(N) 2026-01-29T08:36:19 - Saving resume data completed.
+(N) 2026-01-29T08:36:19 - BitTorrent session successfully finished.
+(N) 2026-01-29T08:36:19 - qBittorrent is now ready to exit
+(N) 2026-01-29T08:37:37 - qBittorrent v5.1.4 started. Process ID: 147
+(N) 2026-01-29T08:37:37 - Using config directory: /config/qBittorrent
+(N) 2026-01-29T08:37:37 - Trying to listen on the following list of IP addresses: "0.0.0.0:6881,[::]:6881"
+(I) 2026-01-29T08:37:37 - Peer ID: "-qB5140-"
+(I) 2026-01-29T08:37:37 - HTTP User-Agent: "qBittorrent/5.1.4"
+(I) 2026-01-29T08:37:37 - Distributed Hash Table (DHT) support: ON
+(I) 2026-01-29T08:37:37 - Local Peer Discovery support: ON
+(I) 2026-01-29T08:37:37 - Peer Exchange (PeX) support: ON
+(I) 2026-01-29T08:37:37 - Anonymous mode: OFF
+(I) 2026-01-29T08:37:37 - Encryption support: ON
+(I) 2026-01-29T08:37:37 - Successfully listening on IP. IP: "127.0.0.1". Port: "TCP/6881"
+(I) 2026-01-29T08:37:37 - Successfully listening on IP. IP: "127.0.0.1". Port: "UTP/6881"
+(I) 2026-01-29T08:37:37 - Successfully listening on IP. IP: "172.19.0.4". Port: "TCP/6881"
+(I) 2026-01-29T08:37:37 - Successfully listening on IP. IP: "172.19.0.4". Port: "UTP/6881"
+(I) 2026-01-29T08:37:37 - Successfully listening on IP. IP: "::1". Port: "TCP/6881"
+(I) 2026-01-29T08:37:37 - Successfully listening on IP. IP: "::1". Port: "UTP/6881"
+(I) 2026-01-29T08:37:37 - IP geolocation database loaded. Type: DBIP-Country-Lite. Build time: Thu Jan 1 02:26:44 2026.
+(N) 2026-01-29T08:37:37 - Using built-in WebUI.
+(N) 2026-01-29T08:37:37 - WebUI translation for selected locale (en) has been successfully loaded.
+(N) 2026-01-29T08:37:37 - WebUI: Now listening on IP: *, port: 8080
+(I) 2026-01-29T08:37:37 - Detected external IP. IP: "117.202.67.99"
